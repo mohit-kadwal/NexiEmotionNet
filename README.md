@@ -46,6 +46,7 @@ parameters (millions) and T the single-image GPU latency (ms).
 - Accuracy differences to NexiEmotionNet (Welch's t-test): ResNet-18 +4.60 points (p < 0.0001), MobileNetV2 +2.14 points (p = 0.0016), EfficientNet-B0 −0.41 points (p = 0.3483, not significant).
 - NexiEmotionNet has the fewest parameters and the lowest GPU latency, but needs more FLOPs and has higher CPU latency than the three baselines. Its efficiency advantage is therefore confined to model size and GPU latency.
 - GPU latency at batch size 1 can be dominated by kernel-launch overhead, so GPU latency and ES are not a measure of computational cost.
+- The notebook's saved outputs for the latency cells (sections 15 and 15c) were produced on the local RTX 5060 machine and differ from the paper; the latency values reported in the paper and in this README were measured in a separate Google Colab session (Tesla T4 GPU, Xeon CPU).
 
 ## Ablation study (RAF-DB, mean ± SD over 5 seeds)
 
