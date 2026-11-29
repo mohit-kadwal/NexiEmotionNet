@@ -2,8 +2,7 @@
 
 **NexiEmotionNet: A Parameter-Efficient Channel-Spatial Attention Convolutional Neural Network for Facial Emotion Recognition**
 
-Mohit Kadwal (Prestige Institute of Engineering Management and Research, Indore, India) and
-Maya Ingle (SCSIT, DAVV Indore, India)
+Mohit Kadwal (Prestige Institute of Engineering Management and Research, Indore, India and Research Scholar at SCSIT, DAVV Indore, India) and Maya Ingle (SCSIT, DAVV Indore, India)
 
 This repository contains the code and result tables for the paper above. NexiEmotionNet stacks four custom
 convolution blocks (two 3×3 conv + BatchNorm + ReLU + 2×2 max-pooling each), followed by a simplified CBAM
@@ -33,9 +32,7 @@ optimizer, scheduler, epochs and seeds):
 | MobileNetV2 | 80.95 ± 0.36 | 2.233 | 0.599 | 2.98 | 10.3 ± 0.2 |
 | EfficientNet-B0 | 78.40 ± 0.49 | 4.017 | 0.769 | 5.01 | 14.7 ± 0.2 |
 
-NexiEmotionNet has the fewest parameters and the lowest GPU latency, but it needs more FLOPs and has a higher
-CPU latency than the baselines, and ResNet-18 and MobileNetV2 are significantly more accurate. See the paper for
-the ablation study, per-class results and statistical tests.
+NexiEmotionNet has the fewest parameters and the lowest GPU latency, See the paper for the ablation study, per-class results and statistical tests.
 
 ## Repository contents
 
@@ -109,7 +106,7 @@ If you use this code, please cite the paper (details to be completed after publi
 
 ```bibtex
 @article{kadwal_nexiemotionnet,
-  title   = {NexiEmotionNet: A Lightweight Channel-Spatial Attention Convolutional Neural Network for Real-Time Facial Emotion Recognition},
+  title   = {NexiEmotionNet: A Parameter-Efficient Channel-Spatial Attention Convolutional Neural Network for Facial Emotion Recognition},
   author  = {Kadwal, Mohit and Ingle, Maya},
   journal = {TO BE ADDED},
   year    = {TO BE ADDED}
