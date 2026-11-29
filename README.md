@@ -1,6 +1,6 @@
 # NexiEmotionNet
 
-**A Lightweight Channel-Spatial Attention Convolutional Neural Network for Real-Time Facial Emotion Recognition**
+**NexiEmotionNet: A Parameter-Efficient Channel-Spatial Attention Convolutional Neural Network for Facial Emotion Recognition**
 
 Mohit Kadwal (Prestige Institute of Engineering Management and Research, Indore, India) and
 Maya Ingle (SCSIT, DAVV Indore, India)
